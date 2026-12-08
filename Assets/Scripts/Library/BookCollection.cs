@@ -2,14 +2,10 @@ using UnityEngine;
 
 public class BookCollection : MonoBehaviour, IInteractable
 {
-    private BookshelfController BookshelfGameUI;
+
+    public GameObject Bookshelf;
 
     private bool isBookshelfActive;
-
-    void Start()
-    {
-        BookshelfGameUI = BookshelfController.instance;
-    }
 
     public bool CanInteract()
     {
@@ -24,15 +20,12 @@ public class BookCollection : MonoBehaviour, IInteractable
         }
         else
         {
-            StartBookshelfGame();
+            Bookshelf.SetActive(true);
             PauseController.SetPause(true);
+            Destroy(gameObject);
 
         }
 
     }
 
-    void StartBookshelfGame()
-    {
-        BookshelfGameUI.ShowBookshelfGameUI(true);
-    }
 }

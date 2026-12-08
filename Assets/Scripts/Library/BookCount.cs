@@ -1,22 +1,33 @@
 using UnityEngine;
+using TMPro;
 
 public class BookCount : MonoBehaviour
 {
-    public int totalBooks = 0;
+    [SerializeField] TextMeshProUGUI CrossOne;
+    [SerializeField] TextMeshProUGUI CrossTwo;
 
-    public void PlusBook()
+    private int BookOne;
+    private int BookTwo;
+
+    public void PlusBookOne()
     {
-        totalBooks++;
-        Debug.Log("Books: " + totalBooks);
+        BookOne++;
+    }
+
+    public void PlusBookTwo()
+    {
+        BookTwo++;
     }
 
     private void Update()
     {
-
-        if (totalBooks == 4)
+        if (BookOne > 0)
         {
-            Debug.Log("you collected all books!");
+            CrossOne.fontStyle = FontStyles.Strikethrough;
         }
-
+        if (BookTwo > 0)
+        {
+            CrossTwo.fontStyle = FontStyles.Strikethrough;
+        }
     }
 }
