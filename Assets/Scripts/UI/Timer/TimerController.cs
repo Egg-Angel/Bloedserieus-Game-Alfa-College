@@ -48,4 +48,9 @@ public class TimerController : MonoBehaviour
 
         TimerText.text = string.Format("{0:00}:{1:00}", mins, secs);
     }
+
+    public void EndTimer()
+    {
+        Destroy(gameObject);
+    }
 }
