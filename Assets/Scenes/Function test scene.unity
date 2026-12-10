@@ -399,6 +399,57 @@ Transform:
   m_Children: []
   m_Father: {fileID: 436579494}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &64823366
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 64823367}
+  - component: {fileID: 64823368}
+  m_Layer: 0
+  m_Name: NotRight Product2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &64823367
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 64823366}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 822778480}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &64823368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 64823366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74de29dcfd5507e4eb92e07a7ad8dbbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueTrigger
+  dialogue:
+    dialogueLines:
+    - character:
+        name: Wc meisje
+        icon: {fileID: 0}
+      line: Huh, ik wist niet dat wij menstruatie cups hadden... Maar dit is geen
+        maandverband
 --- !u!1 &67138916
 GameObject:
   m_ObjectHideFlags: 0
@@ -13646,21 +13697,11 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 35, y: 29, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 10
-      m_TileSpriteIndex: 10
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
   - first: {x: 36, y: 29, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 11
-      m_TileSpriteIndex: 11
+      m_TileIndex: 9
+      m_TileSpriteIndex: 9
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -13796,21 +13837,11 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 35, y: 30, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 13
-      m_TileSpriteIndex: 13
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
   - first: {x: 36, y: 30, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 14
-      m_TileSpriteIndex: 14
+      m_TileIndex: 8
+      m_TileSpriteIndex: 8
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -13836,21 +13867,11 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 21, y: 33, z: 0}
+  - first: {x: 22, y: 33, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 16
       m_TileSpriteIndex: 16
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 22, y: 33, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 17
-      m_TileSpriteIndex: 17
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -13986,21 +14007,11 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: 21, y: 34, z: 0}
+  - first: {x: 22, y: 34, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 19
       m_TileSpriteIndex: 19
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: 22, y: 34, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 20
-      m_TileSpriteIndex: 20
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -14554,31 +14565,31 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: fc62b1b2a8c643d4e8982a76192493e2, type: 2}
   - m_RefCount: 13
     m_Data: {fileID: 11400000, guid: 9b14c208214468645a733f69348fa362, type: 2}
-  - m_RefCount: 5
+  - m_RefCount: 6
     m_Data: {fileID: 11400000, guid: 92132b38d0063fa46807968239e71617, type: 2}
-  - m_RefCount: 5
+  - m_RefCount: 6
     m_Data: {fileID: 11400000, guid: 3e8a1183da4db4e478b98c4f6e1cb898, type: 2}
-  - m_RefCount: 5
+  - m_RefCount: 4
     m_Data: {fileID: 11400000, guid: 659733183f6d6974dae3b7ca3953add7, type: 2}
-  - m_RefCount: 11
+  - m_RefCount: 10
     m_Data: {fileID: 11400000, guid: 3c39a6cbd2fad1f4880fbd68ee563ee0, type: 2}
   - m_RefCount: 5
     m_Data: {fileID: 11400000, guid: b85500ef0cbc1d349830a27a04048e69, type: 2}
-  - m_RefCount: 5
+  - m_RefCount: 4
     m_Data: {fileID: 11400000, guid: 7f0ba4b165fbe0f428a08ae59690b8c6, type: 2}
-  - m_RefCount: 11
+  - m_RefCount: 10
     m_Data: {fileID: 11400000, guid: 1e0b1ae65e948b74880c04c2d5c18aa9, type: 2}
   - m_RefCount: 5
     m_Data: {fileID: 11400000, guid: 459ce6dd14616db4592ef412720fed08, type: 2}
   - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: c292265c27b0e984dbcb65543b32c09b, type: 2}
-  - m_RefCount: 2
+  - m_RefCount: 1
     m_Data: {fileID: 11400000, guid: e33d91c0213d5334dafeb8d0bc915e31, type: 2}
   - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: b98188dc7abb96a4f979e565d6e89a62, type: 2}
   - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: c147ae91cafd95344b9c6c5e8a7c856c, type: 2}
-  - m_RefCount: 2
+  - m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 5a280433be3f00d4d8d1a22f915fd3dc, type: 2}
   - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: b7e75edba4ec93343b1b4dbac37efc44, type: 2}
@@ -14699,31 +14710,31 @@ Tilemap:
     m_Data: {fileID: 1054170509, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
   - m_RefCount: 13
     m_Data: {fileID: -1640598327, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
-  - m_RefCount: 5
+  - m_RefCount: 6
     m_Data: {fileID: 629708203, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
-  - m_RefCount: 5
+  - m_RefCount: 6
     m_Data: {fileID: -659354688, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
-  - m_RefCount: 5
+  - m_RefCount: 4
     m_Data: {fileID: 1011931715, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
-  - m_RefCount: 11
+  - m_RefCount: 10
     m_Data: {fileID: 232638802, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
   - m_RefCount: 5
     m_Data: {fileID: 72660157, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
-  - m_RefCount: 5
+  - m_RefCount: 4
     m_Data: {fileID: -2004372125, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
-  - m_RefCount: 11
+  - m_RefCount: 10
     m_Data: {fileID: 1802418391, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
   - m_RefCount: 5
     m_Data: {fileID: 2067756224, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
   - m_RefCount: 2
     m_Data: {fileID: 8082711052088691165, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
-  - m_RefCount: 2
+  - m_RefCount: 1
     m_Data: {fileID: 8075162513241199599, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
   - m_RefCount: 2
     m_Data: {fileID: -5956598445842656674, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
   - m_RefCount: 2
     m_Data: {fileID: 6239209381987504189, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
-  - m_RefCount: 2
+  - m_RefCount: 1
     m_Data: {fileID: -1261807753539413525, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
   - m_RefCount: 2
     m_Data: {fileID: 1007882683517113440, guid: 9248709d7dc982f4981e3e2b14ea7cd5, type: 3}
@@ -14828,7 +14839,7 @@ Tilemap:
   - m_RefCount: 2
     m_Data: {fileID: 1482456413, guid: 55962a4beeb5f214280d06fab212ab24, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 228
+  - m_RefCount: 224
     m_Data:
       e00: 1
       e01: 0
@@ -14847,7 +14858,7 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 228
+  - m_RefCount: 224
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -18145,8 +18156,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 891769687}
-        m_TargetAssemblyTypeName: NPC, Assembly-CSharp
+      - m_Target: {fileID: 1592440199}
+        m_TargetAssemblyTypeName: DialogueTrigger, Assembly-CSharp
         m_MethodName: Interact
         m_Mode: 1
         m_Arguments:
@@ -18177,8 +18188,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 8972109696817107987, guid: 3469165390c373f4ca3bf6b8de9b944d, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -19064,7 +19075,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -19825,6 +19836,8 @@ Transform:
   m_Children:
   - {fileID: 891769688}
   - {fileID: 850541280}
+  - {fileID: 64823367}
+  - {fileID: 1592440200}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &822778481
@@ -20741,27 +20754,14 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 891769688}
-  - component: {fileID: 891769687}
+  - component: {fileID: 891769689}
   m_Layer: 0
-  m_Name: Not Right
+  m_Name: NotRight Product1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &891769687
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 891769686}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 79b99dc3268adba45aaa2f79b8be9760, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  dialogueData: {fileID: 11400000, guid: e9f5eb8e156d0464694a5993e479941f, type: 2}
 --- !u!4 &891769688
 Transform:
   m_ObjectHideFlags: 0
@@ -20777,6 +20777,24 @@ Transform:
   m_Children: []
   m_Father: {fileID: 822778480}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &891769689
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 891769686}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74de29dcfd5507e4eb92e07a7ad8dbbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueTrigger
+  dialogue:
+    dialogueLines:
+    - character:
+        name: Wc meisje
+        icon: {fileID: 0}
+      line: Dit is een tampon, ik vroeg om maandverband!
 --- !u!1 &896014595
 GameObject:
   m_ObjectHideFlags: 0
@@ -20969,8 +20987,8 @@ Transform:
   m_GameObject: {fileID: 924292827}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.39, y: 1.9358, z: 0}
-  m_LocalScale: {x: 0.6289, y: 1.9781644, z: 1}
+  m_LocalPosition: {x: 0.2967, y: 2.5871, z: 0}
+  m_LocalScale: {x: 2.002229, y: 0.67556244, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1546667229}
@@ -22624,8 +22642,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 1043772419373836789, guid: 3469165390c373f4ca3bf6b8de9b944d, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -23595,8 +23613,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 891769687}
-        m_TargetAssemblyTypeName: NPC, Assembly-CSharp
+      - m_Target: {fileID: 891769689}
+        m_TargetAssemblyTypeName: DialogueTrigger, Assembly-CSharp
         m_MethodName: Interact
         m_Mode: 1
         m_Arguments:
@@ -23627,8 +23645,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 7069344297145028983, guid: 3469165390c373f4ca3bf6b8de9b944d, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -45259,7 +45277,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.38309288, y: 1.9746971}
+  m_Offset: {x: 0.37435722, y: 2.5551727}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -45269,7 +45287,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.5697136, y: 1.7596474}
+  m_Size: {x: 2.0846138, y: 0.59869623}
   m_EdgeRadius: 0
 --- !u!4 &1546667229
 Transform:
@@ -45823,6 +45841,56 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.83610636, y: 2.9422846}
   m_EdgeRadius: 0
+--- !u!1 &1592440198
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1592440200}
+  - component: {fileID: 1592440199}
+  m_Layer: 0
+  m_Name: NotRight Product3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1592440199
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1592440198}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74de29dcfd5507e4eb92e07a7ad8dbbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueTrigger
+  dialogue:
+    dialogueLines:
+    - character:
+        name: Wc meisje
+        icon: {fileID: 0}
+      line: Ondergoed? Oh! Mesntruatie ondergoed. best cool maar dit is geen maandverband
+--- !u!4 &1592440200
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1592440198}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 822778480}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1607253856
 GameObject:
   m_ObjectHideFlags: 0
@@ -46011,8 +46079,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 891769687}
-        m_TargetAssemblyTypeName: NPC, Assembly-CSharp
+      - m_Target: {fileID: 64823368}
+        m_TargetAssemblyTypeName: DialogueTrigger, Assembly-CSharp
         m_MethodName: Interact
         m_Mode: 1
         m_Arguments:
@@ -46043,8 +46111,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 3152936166168716897, guid: 3469165390c373f4ca3bf6b8de9b944d, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
